@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="560" viewBox="0 0 1024 560" font-family="Helvetica, Arial, sans-serif">
+  <!-- Title -->
+  <text x="512" y="42" text-anchor="middle" font-size="21" font-weight="700" letter-spacing="2.5" fill="#1c2b3a">INCREMENTAL VS. MARGINAL INCREMENTAL VALUE METRICS</text>
+  <rect x="452" y="58" width="120" height="4" fill="#4a9fd8"/>
+
+  <!-- Axes -->
+  <line x1="140" y1="130" x2="140" y2="500" stroke="#9aa3ab" stroke-width="3"/>
+  <line x1="140" y1="500" x2="940" y2="500" stroke="#9aa3ab" stroke-width="3"/>
+
+  <!-- Curve -->
+  <path d="M168,484 C 340,472 405,432 532,318 C 660,204 700,192 858,184" fill="none" stroke="#111111" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Step brackets -->
+  <g stroke="#a8ddc4" stroke-width="2.5" stroke-dasharray="9 7" fill="none">
+    <path d="M443,393 L532,393 L532,318"/>
+    <path d="M532,318 L621,318 L621,245"/>
+  </g>
+
+  <!-- Dots -->
+  <circle cx="443" cy="393" r="13" fill="#a9adb2"/>
+  <circle cx="621" cy="245" r="13" fill="#a9adb2"/>
+  <circle cx="532" cy="318" r="15" fill="#1f4e9c"/>
+
+  <!-- Incremental Value Metric label -->
+  <g>
+    <rect x="434" y="136" width="192" height="82" fill="#ffffff"/>
+    <text x="452" y="167" font-size="21" font-weight="700" fill="#111111">Incremental</text>
+    <text x="452" y="194" font-size="21" font-weight="700" fill="#111111">Value Metric</text>
+    <rect x="434" y="208" width="192" height="8" fill="#1f4e9c"/>
+    <line x1="532" y1="220" x2="532" y2="292" stroke="#1f4e9c" stroke-width="4"/>
+    <path d="M532,303 l-8,-14 l16,0 Z" fill="#1f4e9c"/>
+  </g>
+
+  <!-- Marginal label -->
+  <g>
+    <rect x="780" y="288" width="200" height="98" fill="#ffffff"/>
+    <rect x="774" y="288" width="8" height="98" fill="#8fd4b4"/>
+    <text x="796" y="317" font-size="21" font-weight="700" fill="#111111">Marginal</text>
+    <text x="796" y="344" font-size="21" font-weight="700" fill="#111111">Incremental</text>
+    <text x="796" y="371" font-size="21" font-weight="700" fill="#111111">Value Metrics</text>
+    <g stroke="#8fd4b4" stroke-width="3">
+      <line x1="770" y1="297" x2="636" y2="297"/>
+      <line x1="770" y1="370" x2="547" y2="370"/>
+    </g>
+    <path d="M626,297 l14,-8 l0,16 Z" fill="#8fd4b4"/>
+    <path d="M537,370 l14,-8 l0,16 Z" fill="#8fd4b4"/>
+  </g>
+
+  <!-- X labels -->
+  <text x="443" y="535" text-anchor="middle" font-size="22" font-weight="600" fill="#4a4f55">-10%</text>
+  <text x="621" y="535" text-anchor="middle" font-size="22" font-weight="600" fill="#4a4f55">+10%</text>
+</svg>

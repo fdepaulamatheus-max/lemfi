@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="660" viewBox="0 0 1024 660" font-family="Helvetica, Arial, sans-serif">
+  <!-- Axis frame -->
+  <line x1="225" y1="15" x2="225" y2="545" stroke="#111111" stroke-width="3"/>
+  <line x1="225" y1="545" x2="1015" y2="545" stroke="#111111" stroke-width="3"/>
+  <line x1="225" y1="272" x2="1015" y2="272" stroke="#8a8f94" stroke-width="1.5"/>
+  <line x1="705" y1="15" x2="705" y2="545" stroke="#8a8f94" stroke-width="1.5"/>
+
+  <!-- Quadrant descriptors -->
+  <g font-size="25" fill="#5f6367">
+    <text x="208" y="52" text-anchor="end">My customer is</text>
+    <text x="208" y="83" text-anchor="end">actively looking</text>
+    <text x="208" y="114" text-anchor="end">for a product</text>
+    <text x="208" y="145" text-anchor="end">like mine.</text>
+    <text x="208" y="345" text-anchor="end">My customer is</text>
+    <text x="208" y="376" text-anchor="end"><tspan font-weight="700">not</tspan> actively</text>
+    <text x="208" y="407" text-anchor="end">looking for a</text>
+    <text x="208" y="438" text-anchor="end">product like</text>
+    <text x="208" y="469" text-anchor="end">mine.</text>
+    <text x="455" y="580" text-anchor="middle">Most random</text>
+    <text x="455" y="611" text-anchor="middle">people could buy</text>
+    <text x="455" y="642" text-anchor="middle">my product.</text>
+    <text x="858" y="580" text-anchor="middle">My target</text>
+    <text x="858" y="611" text-anchor="middle">customer is pretty</text>
+    <text x="858" y="642" text-anchor="middle">specific.</text>
+  </g>
+
+  <!-- Bubbles -->
+  <g opacity="0.72">
+    <circle cx="475" cy="398" r="138" fill="#3ec8a4"/>
+    <circle cx="690" cy="378" r="96" fill="#c9ef9c"/>
+    <circle cx="642" cy="200" r="104" fill="#8ade4e"/>
+    <circle cx="655" cy="142" r="76" fill="#5ecb3c"/>
+    <circle cx="455" cy="318" r="66" fill="#3ec8a4"/>
+    <circle cx="500" cy="376" r="60" fill="#9fc9bd"/>
+    <circle cx="505" cy="100" r="50" fill="#35c9a5"/>
+    <circle cx="668" cy="280" r="46" fill="#8ade4e"/>
+    <circle cx="930" cy="396" r="47" fill="#3aa0d8"/>
+    <circle cx="822" cy="396" r="40" fill="#c3b0e8"/>
+    <circle cx="598" cy="492" r="32" fill="#3ec8a4"/>
+    <circle cx="677" cy="313" r="30" fill="#9dc7a8"/>
+    <circle cx="598" cy="396" r="28" fill="#2fb8a8"/>
+    <circle cx="607" cy="456" r="28" fill="#1f8e80"/>
+    <circle cx="683" cy="113" r="25" fill="#9dc7a8"/>
+    <circle cx="658" cy="442" r="25" fill="#b9e88f"/>
+    <circle cx="822" cy="166" r="25" fill="#4a72b8"/>
+    <circle cx="930" cy="165" r="25" fill="#63bfe0"/>
+    <circle cx="511" cy="296" r="22" fill="#6b5b95"/>
+    <circle cx="855" cy="311" r="22" fill="#2f6fbf"/>
+    <circle cx="521" cy="251" r="18" fill="#f0a94c"/>
+    <circle cx="700" cy="336" r="13" fill="#9aa5a0"/>
+    <circle cx="873" cy="205" r="11" fill="#4a86c8"/>
+    <circle cx="705" cy="319" r="10" fill="#9aa5a0"/>
+    <circle cx="700" cy="157" r="10" fill="#f2c542"/>
+    <circle cx="656" cy="327" r="8" fill="#9aa5a0"/>
+  </g>
+
+  <!-- Labels -->
+  <g font-size="13" fill="#2b2b2b">
+    <text x="505" y="103" text-anchor="middle">Amazon Ads</text>
+    <text x="683" y="117" text-anchor="middle" fill="#6f7a72">Bing Ads</text>
+    <text x="655" y="134" text-anchor="middle" font-weight="600">Google SEM</text>
+    <text x="642" y="203" text-anchor="middle">SEO</text>
+    <text x="688" y="161" text-anchor="end">Discount Sites (Groupon, etc.)</text>
+    <text x="668" y="284" text-anchor="middle" fill="#5c6b52">YouTube</text>
+    <text x="545" y="256">Pinterest</text>
+    <text x="537" y="300">Snapchat</text>
+    <text x="677" y="317" text-anchor="middle" fill="#6f7a72">Affiliate</text>
+    <text x="719" y="323">Reddit</text>
+    <text x="716" y="340" fill="#5f6a60">Podcasts</text>
+    <text x="455" y="322" text-anchor="middle">Display Ads (GDN, DSPs)</text>
+    <text x="500" y="380" text-anchor="middle">Radio</text>
+    <text x="418" y="400" text-anchor="middle">TV</text>
+    <text x="648" y="331" text-anchor="end">Taboola/Outbrain</text>
+    <text x="598" y="400" text-anchor="middle">TikTok</text>
+    <text x="690" y="392" text-anchor="middle">Facebook +</text>
+    <text x="690" y="408" text-anchor="middle">Instagram</text>
+    <text x="658" y="446" text-anchor="middle" fill="#5f6a60">Twitter</text>
+    <text x="607" y="460" text-anchor="middle">Out of Home (Billboards)</text>
+    <text x="638" y="497">Paper News/Mags</text>
+    <text x="822" y="170" text-anchor="middle">Review Sites</text>
+    <text x="930" y="169" text-anchor="middle">Tradeshows</text>
+    <text x="888" y="209">Integrated Partnerships</text>
+    <text x="881" y="315">LinkedIn</text>
+    <text x="822" y="400" text-anchor="middle">Direct Mail</text>
+    <text x="930" y="390" text-anchor="middle">Outbound</text>
+    <text x="930" y="406" text-anchor="middle">(Calling &amp; Email)</text>
+  </g>
+</svg>

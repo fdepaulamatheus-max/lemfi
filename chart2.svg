@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="430" viewBox="0 0 1024 430" font-family="Helvetica, Arial, sans-serif">
+  <!-- Axes -->
+  <line x1="105" y1="18" x2="105" y2="356" stroke="#9aa3ab" stroke-width="4"/>
+  <line x1="105" y1="356" x2="985" y2="356" stroke="#9aa3ab" stroke-width="4"/>
+  <text x="30" y="196" font-size="19" font-weight="700" fill="#111111">CAC</text>
+  <text x="540" y="404" text-anchor="middle" font-size="19" font-weight="700" fill="#111111">Volume</text>
+
+  <!-- Reference lines -->
+  <g stroke-width="3" stroke-dasharray="12 10">
+    <line x1="185" y1="146" x2="845" y2="146" stroke="#b6bbc0"/>
+    <line x1="185" y1="187" x2="845" y2="187" stroke="#8ed6b8"/>
+    <line x1="185" y1="229" x2="845" y2="229" stroke="#1f3f7a"/>
+    <line x1="185" y1="270" x2="845" y2="270" stroke="#177a45"/>
+  </g>
+  <line x1="105" y1="327" x2="845" y2="327" stroke="#c0392b" stroke-width="3"/>
+
+  <!-- Reference labels -->
+  <text x="858" y="151" font-size="13" fill="#a9aeb3">Channel Baseline</text>
+  <text x="858" y="192" font-size="13" fill="#7ec9ab">Creative Improvement</text>
+  <text x="858" y="234" font-size="13" fill="#1f3f7a">Targeting Optimization</text>
+  <text x="858" y="275" font-size="13" fill="#177a45">Team Learnings</text>
+  <text x="858" y="332" font-size="13" fill="#c0392b">Target CAC Threshold</text>
+
+  <!-- Curve -->
+  <path d="M134,263 C 176,259 200,232 214,152 C 229,70 252,44 290,43 C 330,42 351,92 376,131 C 397,162 421,166 461,164 C 561,160 662,146 778,121"
+        fill="none" stroke="#111111" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- A / B markers -->
+  <circle cx="248" cy="78" r="21" fill="#111111"/>
+  <text x="248" y="86" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">A</text>
+  <circle cx="390" cy="146" r="21" fill="#111111"/>
+  <text x="390" y="154" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">B</text>
+
+  <!-- Delta arrows -->
+  <g stroke-width="3">
+    <line x1="742" y1="150" x2="742" y2="177" stroke="#8ed6b8"/>
+    <line x1="742" y1="191" x2="742" y2="218" stroke="#1f3f7a"/>
+    <line x1="742" y1="233" x2="742" y2="259" stroke="#177a45"/>
+  </g>
+  <path d="M742,185 l-7,-11 l14,0 Z" fill="#8ed6b8"/>
+  <path d="M742,226 l-7,-11 l14,0 Z" fill="#1f3f7a"/>
+  <path d="M742,267 l-7,-11 l14,0 Z" fill="#177a45"/>
+  <text x="752" y="155" font-size="11" fill="#8ed6b8">X%</text>
+  <text x="752" y="196" font-size="11" fill="#1f3f7a">Y%</text>
+  <text x="752" y="238" font-size="11" fill="#177a45">Z%</text>
+
+  <!-- Gap indicator -->
+  <line x1="742" y1="286" x2="742" y2="320" stroke="#c0392b" stroke-width="3"/>
+  <path d="M742,278 l-7,11 l14,0 Z" fill="#c0392b"/>
+  <path d="M742,327 l-7,-11 l14,0 Z" fill="#c0392b"/>
+  <circle cx="768" cy="303" r="9" fill="none" stroke="#c0392b" stroke-width="2"/>
+  <path d="M762,297 l12,12 M774,297 l-12,12" stroke="#c0392b" stroke-width="2"/>
+</svg>
